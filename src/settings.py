@@ -4,7 +4,7 @@ from pydantic_settings import BaseSettings
 
 class Settings(BaseSettings):
     gather_stats: bool
-    port: int
+    server_port: int
     stats_api_token: str
     stats_url: str
 
