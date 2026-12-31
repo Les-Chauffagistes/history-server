@@ -37,10 +37,10 @@ async def main():
     client: PoolAPIClient | None = None
     try:
         await runner.setup()
-        if settings.port:
-            site = web.TCPSite(runner, '0.0.0.0', settings.port)
+        if settings.server_port:
+            site = web.TCPSite(runner, '0.0.0.0', settings.server_port)
             await site.start()
-        hs_init.log.info(f'Serveur interne en ligne sur localhost:{settings.port}')
+        hs_init.log.info(f'Serveur interne en ligne sur localhost:{settings.server_port}')
         if settings.gather_stats:
             log.info("Stats will be collected")
             # construit hors de la tâche : une erreur de config fait échouer le démarrage
