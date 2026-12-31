@@ -3,6 +3,4 @@ chauff-cmn>=0.4.20
 python-dotenv
 asyncpg
 aiohttp_cors
-pytest
-pytest-cov
 pydantic_settings

@@ -9,7 +9,7 @@ on:
  
 jobs:
   test:
-    uses: Les-Chauffagistes/deploy/.github/workflows/test.yml@develop
+    uses: Les-Chauffagistes/deploy/.github/workflows/test.yml@9bd5eff02757a9501d8d91ba766757e60afd9aae
     with:
       python-version: '3.13'
     secrets: inherit
