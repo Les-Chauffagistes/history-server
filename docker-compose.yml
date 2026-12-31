@@ -9,9 +9,9 @@ services:
     stop_grace_period: 30s
     env_file: .env
     ports:
-      - "${PORT:-8050}:8050"
+      - "${SERVER_PORT:-8050}:8050"
     environment:
-      PORT: "8050"
+      SERVER_PORT: "8050"
       DB_HOST: timescaledb
       DB_NAME: chauffagistes
       DB_USER: ${DB_USER}
